@@ -3,208 +3,336 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BlockZone.PL - Regulamin Sklepu</title>
+<title>Regulamin Sklepu BlockZone.PL</title>
 
 <style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
+*{box-sizing:border-box;margin:0;padding:0}
 
 body{
-font-family:Arial,sans-serif;
-background:
-radial-gradient(circle at top,#8b0000 0%,#220000 25%,#080808 70%);
+font-family:Arial,Helvetica,sans-serif;
 color:white;
+background:
+radial-gradient(circle at top,#9b0000 0%,#240000 28%,#050505 75%);
 min-height:100vh;
+overflow-x:hidden;
+}
+
+body:before{
+content:"";
+position:fixed;
+inset:0;
+background-image:
+linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),
+linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);
+background-size:45px 45px;
+pointer-events:none;
 }
 
 .header{
+position:relative;
 text-align:center;
-padding:80px 20px;
+padding:80px 20px 45px;
 }
 
-.header h1{
-font-size:70px;
-color:#ff2b2b;
+.logo{
+font-size:clamp(42px,10vw,86px);
+font-weight:900;
+letter-spacing:2px;
+color:#fff;
 text-shadow:
-0 0 10px red,
-0 0 25px red,
-0 0 50px red;
-margin-bottom:15px;
+0 0 10px #ff0000,
+0 0 25px #ff0000,
+0 0 55px #ff0000;
 }
 
-.header p{
-font-size:22px;
-letter-spacing:5px;
+.logo span{color:#ff1f1f}
+
+.subtitle{
+margin-top:16px;
+font-size:clamp(16px,4vw,24px);
+letter-spacing:4px;
 color:#ddd;
 }
 
-.line{
-width:250px;
-height:4px;
-background:#ff2b2b;
-margin:20px auto;
-box-shadow:0 0 20px red;
-border-radius:20px;
+.glow-line{
+width:min(360px,80%);
+height:5px;
+background:#ff1f1f;
+margin:24px auto 0;
+border-radius:99px;
+box-shadow:0 0 25px red;
 }
 
-.container{
-max-width:1300px;
-margin:auto;
-padding:30px;
+.wrapper{
+width:min(1180px,94%);
+margin:0 auto 50px;
+position:relative;
 }
 
-.box{
-background:rgba(15,15,15,.95);
-border:2px solid #ff2b2b;
-border-radius:25px;
-padding:35px;
+.panel{
+background:rgba(10,10,13,.94);
+border:2px solid rgba(255,31,31,.9);
+border-radius:28px;
+padding:26px;
 box-shadow:
-0 0 20px rgba(255,0,0,.4),
-0 0 60px rgba(255,0,0,.2);
+0 0 35px rgba(255,0,0,.45),
+inset 0 0 0 1px rgba(255,255,255,.06);
+}
+
+.top{
+display:flex;
+justify-content:space-between;
+gap:15px;
+flex-wrap:wrap;
+align-items:center;
+padding:18px;
+border-radius:18px;
+background:linear-gradient(90deg,rgba(255,0,0,.28),rgba(255,255,255,.04));
+margin-bottom:25px;
+}
+
+.top b{color:#fff;font-size:20px}
+
+.badge{
+background:#ff1f1f;
+padding:10px 16px;
+border-radius:12px;
+font-weight:bold;
+box-shadow:0 0 18px rgba(255,0,0,.55);
 }
 
 .section{
-margin-bottom:35px;
-padding:20px;
-border-left:4px solid #ff2b2b;
-background:rgba(255,255,255,.03);
-border-radius:12px;
+margin-bottom:22px;
+padding:22px;
+border-radius:20px;
+background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.025));
+border:1px solid rgba(255,255,255,.08);
+border-left:5px solid #ff1f1f;
 }
 
 h2{
-color:#ff4444;
-margin-bottom:20px;
-font-size:30px;
+color:#ff3b3b;
+font-size:clamp(22px,5vw,31px);
+margin-bottom:15px;
+text-shadow:0 0 12px rgba(255,0,0,.5);
 }
 
 ol{
-padding-left:35px;
+padding-left:30px;
 }
 
 li{
-margin-bottom:14px;
-line-height:1.8;
-transition:.2s;
+font-size:16px;
+line-height:1.75;
+margin-bottom:10px;
+padding-left:4px;
 }
 
-li:hover{
-color:#ff5555;
-transform:translateX(5px);
+li::marker{
+color:#ff2b2b;
+font-weight:bold;
 }
 
 .footer{
 text-align:center;
-padding:40px;
-color:#999;
+color:#aaa;
+padding:28px 10px 5px;
 font-size:14px;
 }
 
+@media(max-width:600px){
+.header{padding:55px 12px 30px}
+.panel{padding:15px;border-radius:20px}
+.section{padding:16px}
+.top{display:block;text-align:center}
+.badge{display:inline-block;margin-top:12px}
+li{font-size:15px}
+}
 </style>
-
 </head>
+
 <body>
 
-<div class="header">
-<h1>BLOCKZONE.PL</h1>
-<div class="line"></div>
-<p>REGULAMIN SKLEPU</p>
+<header class="header">
+<div class="logo">BLOCKZONE<span>.PL</span></div>
+<div class="subtitle">REGULAMIN SKLEPU</div>
+<div class="glow-line"></div>
+</header>
+
+<main class="wrapper">
+<div class="panel">
+
+<div class="top">
+<b>Oficjalny regulamin sklepu BlockZone.PL</b>
+<div class="badge">100 PUNKTÓW</div>
 </div>
 
-<div class="container">
-
-<div class="box">
-
 <div class="section">
-<h2>§1. POSTANOWIENIA OGÓLNE</h2>
-<ol>
-<li>Sklep internetowy BlockZone.PL umożliwia zakup usług cyfrowych związanych z serwerem Minecraft.</li>
-<li>Dokonanie zakupu oznacza akceptację regulaminu.</li>
-<li>Wszystkie produkty mają charakter cyfrowy.</li>
-<li>Produkty dostarczane są automatycznie na konto gracza.</li>
-<li>Kupujący odpowiada za poprawność podanych danych.</li>
-<li>Administracja może zmieniać ofertę sklepu.</li>
-<li>Administracja może zmieniać ceny produktów.</li>
-<li>Administracja może organizować promocje.</li>
-<li>Administracja może zakończyć promocję w dowolnym momencie.</li>
-<li>Regulamin obowiązuje wszystkich użytkowników sklepu.</li>
+<h2>§1. Postanowienia ogólne</h2>
+<ol start="1">
+<li>Sklep internetowy BlockZone.PL umożliwia zakup usług cyfrowych związanych z serwerem Minecraft BlockZone.PL.</li>
+<li>Właścicielem sklepu jest administracja serwera BlockZone.PL.</li>
+<li>Korzystanie ze sklepu oznacza pełną akceptację niniejszego regulaminu.</li>
+<li>Regulamin obowiązuje każdego użytkownika dokonującego zakupu.</li>
+<li>Wszystkie produkty dostępne w sklepie mają charakter cyfrowy.</li>
+<li>Produkty dostarczane są elektronicznie na wskazane konto gracza.</li>
+<li>Zakup produktu oznacza zawarcie umowy o dostarczenie treści cyfrowej.</li>
+<li>Administracja ma prawo zmieniać ofertę sklepu w dowolnym momencie.</li>
+<li>Administracja ma prawo zmieniać ceny produktów bez wcześniejszego powiadomienia.</li>
+<li>Administracja ma prawo organizować oraz kończyć promocje czasowe.</li>
 </ol>
 </div>
 
 <div class="section">
-<h2>§2. PŁATNOŚCI</h2>
+<h2>§2. Zakupy i realizacja</h2>
 <ol start="11">
-<li>Płatności realizowane są przez RisePay.</li>
-<li>Dostępne metody płatności zależą od operatora.</li>
-<li>Zakup uznawany jest za zrealizowany po zaksięgowaniu płatności.</li>
-<li>Nieopłacone zamówienia nie są realizowane.</li>
-<li>Administracja nie przechowuje danych kart płatniczych.</li>
-<li>Administracja nie przechowuje danych logowania do płatności.</li>
-<li>Problemy z płatnością należy zgłaszać administracji.</li>
-<li>Fałszywe potwierdzenia płatności są zabronione.</li>
-<li>Próby oszustwa płatniczego skutkują blokadą konta.</li>
-<li>Zakup jest dobrowolny.</li>
+<li>Zakupów w sklepie można dokonywać przez 24 godziny na dobę.</li>
+<li>Kupujący jest zobowiązany do podania poprawnego nicku Minecraft.</li>
+<li>Błędnie wpisany nick może uniemożliwić poprawne dostarczenie produktu.</li>
+<li>Administracja nie odpowiada za błędnie wpisany nick przez kupującego.</li>
+<li>Produkty przyznawane są automatycznie po poprawnym zaksięgowaniu płatności.</li>
+<li>Standardowy czas realizacji zamówienia wynosi do 15 minut.</li>
+<li>W wyjątkowych przypadkach realizacja zamówienia może potrwać do 48 godzin.</li>
+<li>W przypadku braku produktu należy skontaktować się z administracją serwera.</li>
+<li>Do zgłoszenia należy dołączyć nick, datę zakupu oraz potwierdzenie płatności.</li>
+<li>Administracja może ręcznie przyznać produkt po pozytywnej weryfikacji zgłoszenia.</li>
 </ol>
 </div>
 
 <div class="section">
-<h2>§3. USŁUGI I RANGI</h2>
+<h2>§3. Płatności</h2>
 <ol start="21">
-<li>Zakup rangi nie daje immunitetu od kar.</li>
-<li>Gracz musi przestrzegać regulaminu serwera.</li>
-<li>Administracja może odebrać usługę za łamanie regulaminu.</li>
-<li>Rangi czasowe wygasają automatycznie.</li>
-<li>Administracja może zmieniać zawartość rang.</li>
-<li>Zmiany nie stanowią podstawy zwrotu.</li>
-<li>Usługi przypisane są do jednego konta.</li>
-<li>Nie można ich przenosić bez zgody administracji.</li>
-<li>Sprzedaż usług osobom trzecim jest zabroniona.</li>
-<li>Administracja może wycofać usługę z oferty.</li>
+<li>Płatności obsługiwane są przez operatora płatności RisePay.</li>
+<li>Dostępne metody płatności zależą od operatora płatności.</li>
+<li>Administracja nie przechowuje danych kart płatniczych użytkowników.</li>
+<li>Administracja nie przechowuje danych logowania do systemów płatności.</li>
+<li>Problemy z płatnością należy zgłaszać administracji lub operatorowi płatności.</li>
+<li>Zakup uznaje się za poprawny dopiero po zaksięgowaniu płatności.</li>
+<li>Nieopłacone zamówienia nie są realizowane.</li>
+<li>Próba cofnięcia płatności po otrzymaniu produktu może skutkować blokadą konta.</li>
+<li>Fałszywe potwierdzenia płatności są zabronione.</li>
+<li>Próba oszustwa płatniczego może skutkować permanentną blokadą konta.</li>
 </ol>
 </div>
 
 <div class="section">
-<h2>§4. ZWROTY I REKLAMACJE</h2>
+<h2>§4. Rangi, pakiety i usługi</h2>
 <ol start="31">
-<li>Produkty mają charakter cyfrowy.</li>
-<li>Po dostarczeniu produktu zwrot środków nie przysługuje.</li>
-<li>Ban nie uprawnia do zwrotu pieniędzy.</li>
-<li>Mute nie uprawnia do zwrotu pieniędzy.</li>
-<li>Kick nie uprawnia do zwrotu pieniędzy.</li>
-<li>Reklamacje można zgłaszać przez Discord.</li>
-<li>Reklamacja musi zawierać nick gracza.</li>
-<li>Reklamacja musi zawierać opis problemu.</li>
-<li>Reklamacje rozpatrywane są do 14 dni.</li>
-<li>Administracja może poprosić o dodatkowe informacje.</li>
+<li>Zakup rangi nie daje immunitetu od kar administracyjnych.</li>
+<li>Gracz posiadający rangę musi przestrzegać regulaminu serwera.</li>
+<li>Administracja może odebrać rangę za łamanie regulaminu serwera.</li>
+<li>Rangi czasowe wygasają automatycznie po upływie określonego czasu.</li>
+<li>Rangi stałe mogą zostać zmienione w przypadku zmian technicznych serwera.</li>
+<li>Administracja może modyfikować zawartość rang, pakietów i usług.</li>
+<li>Zmiany zawartości rang nie są podstawą do zwrotu środków.</li>
+<li>Zakupione usługi przypisane są do konkretnego konta Minecraft.</li>
+<li>Usług nie można przenosić między kontami bez zgody administracji.</li>
+<li>Sprzedaż lub odsprzedaż zakupionych usług bez zgody administracji jest zabroniona.</li>
 </ol>
 </div>
 
 <div class="section">
-<h2>§5. POSTANOWIENIA KOŃCOWE</h2>
+<h2>§5. Klucze, skrzynki i losowania</h2>
 <ol start="41">
-<li>Administracja może aktualizować regulamin.</li>
-<li>Zmiany obowiązują od momentu publikacji.</li>
-<li>Nieznajomość regulaminu nie zwalnia z jego przestrzegania.</li>
-<li>Zakup produktów wspiera rozwój serwera.</li>
-<li>Środki przeznaczane są na utrzymanie serwera.</li>
-<li>Sugestie można zgłaszać administracji.</li>
-<li>Administracja może czasowo wyłączyć sklep.</li>
-<li>Awarie techniczne mogą opóźnić realizację zamówień.</li>
-<li>Dokonanie zakupu oznacza pełną akceptację regulaminu.</li>
-<li>Regulamin wchodzi w życie z dniem publikacji.</li>
+<li>Klucze do skrzynek są produktami cyfrowymi.</li>
+<li>Nagrody ze skrzynek są przyznawane losowo.</li>
+<li>Administracja nie gwarantuje otrzymania konkretnej nagrody.</li>
+<li>Zakup klucza oznacza akceptację losowego charakteru nagród.</li>
+<li>Wylosowana nagroda nie podlega wymianie na inną nagrodę.</li>
+<li>Utrata klucza z winy gracza nie stanowi podstawy reklamacji.</li>
+<li>Administracja może zmieniać zawartość skrzynek.</li>
+<li>Zmiana zawartości skrzynek nie stanowi podstawy zwrotu.</li>
+<li>Błędy skrzynek należy zgłaszać administracji.</li>
+<li>Wykorzystywanie błędów skrzynek jest zabronione.</li>
 </ol>
 </div>
 
+<div class="section">
+<h2>§6. Waluta serwerowa i przedmioty</h2>
+<ol start="51">
+<li>Waluta serwerowa nie posiada wartości poza serwerem BlockZone.PL.</li>
+<li>Waluta serwerowa nie podlega wymianie na prawdziwe pieniądze.</li>
+<li>Waluta serwerowa służy wyłącznie do rozgrywki na serwerze.</li>
+<li>Administracja może resetować walutę serwerową w przypadku błędów.</li>
+<li>Administracja może usuwać walutę zdobytą nieuczciwie.</li>
+<li>Przedmioty zakupione w sklepie są produktami cyfrowymi.</li>
+<li>Administracja nie odpowiada za utratę przedmiotów z winy gracza.</li>
+<li>Administracja nie ma obowiązku przywracania przedmiotów utraconych przez śmierć w grze.</li>
+<li>Reset trybu gry nie stanowi podstawy do zwrotu środków.</li>
+<li>Zmiany ekonomii serwera nie stanowią podstawy do zwrotu środków.</li>
+</ol>
+</div>
+
+<div class="section">
+<h2>§7. Zwroty i reklamacje</h2>
+<ol start="61">
+<li>Wszystkie produkty w sklepie są produktami cyfrowymi dostarczanymi elektronicznie.</li>
+<li>Klient wyraża zgodę na natychmiastową realizację usługi po dokonaniu płatności.</li>
+<li>Po dostarczeniu produktu zwrot środków nie przysługuje.</li>
+<li>Ban nie uprawnia do zwrotu środków.</li>
+<li>Mute nie uprawnia do zwrotu środków.</li>
+<li>Kick nie uprawnia do zwrotu środków.</li>
+<li>Inna kara administracyjna nie stanowi podstawy do zwrotu środków.</li>
+<li>Reklamacje można zgłaszać przez Discord serwera.</li>
+<li>Reklamacja powinna zawierać nick, datę zakupu, potwierdzenie płatności oraz opis problemu.</li>
+<li>Reklamacje rozpatrywane są w terminie do 14 dni.</li>
+</ol>
+</div>
+
+<div class="section">
+<h2>§8. Bezpieczeństwo i nadużycia</h2>
+<ol start="71">
+<li>Użytkownik odpowiada za bezpieczeństwo swojego konta Minecraft.</li>
+<li>Administracja nie odpowiada za utratę dostępu do konta Minecraft.</li>
+<li>Zabrania się wykorzystywania błędów sklepu.</li>
+<li>Zabrania się wykorzystywania błędów rang, pakietów i usług.</li>
+<li>Wykrycie nadużyć może skutkować blokadą usług.</li>
+<li>Administracja może usunąć korzyści uzyskane przez błędy techniczne.</li>
+<li>Zakazane jest oszukiwanie administracji.</li>
+<li>Zakazane jest wyłudzanie usług lub produktów.</li>
+<li>Zakazane jest podszywanie się pod innych graczy podczas zakupu.</li>
+<li>Próba obejścia kary może skutkować odebraniem zakupionych usług.</li>
+</ol>
+</div>
+
+<div class="section">
+<h2>§9. Odpowiedzialność administracji</h2>
+<ol start="81">
+<li>Administracja dokłada wszelkich starań, aby sklep działał prawidłowo.</li>
+<li>Administracja może czasowo wyłączyć sklep w celu konserwacji.</li>
+<li>Prace techniczne mogą powodować czasową niedostępność sklepu.</li>
+<li>Awarie techniczne mogą opóźnić realizację zamówienia.</li>
+<li>Administracja nie odpowiada za awarie Mojang.</li>
+<li>Administracja nie odpowiada za awarie Microsoft.</li>
+<li>Administracja nie odpowiada za awarie operatorów internetowych.</li>
+<li>Administracja nie odpowiada za błędy operatora płatności.</li>
+<li>Administracja nie odpowiada za skutki nieznajomości regulaminu.</li>
+<li>Administracja może odmówić realizacji zamówienia w uzasadnionych przypadkach.</li>
+</ol>
+</div>
+
+<div class="section">
+<h2>§10. Postanowienia końcowe</h2>
+<ol start="91">
+<li>Zakup produktów wspiera rozwój serwera BlockZone.PL.</li>
+<li>Środki ze sklepu przeznaczane są na utrzymanie i rozwój serwera.</li>
+<li>Sugestie dotyczące sklepu można zgłaszać administracji.</li>
+<li>Korzystanie ze sklepu oznacza akceptację wszystkich punktów regulaminu.</li>
+<li>Nieznajomość regulaminu nie zwalnia z jego przestrzegania.</li>
+<li>Użytkownik potwierdza zapoznanie się z regulaminem przed zakupem.</li>
+<li>Aktualna wersja regulaminu jest zawsze wersją obowiązującą.</li>
+<li>Administracja ma prawo zmieniać regulamin w dowolnym czasie.</li>
+<li>Zmiany regulaminu obowiązują od momentu ich publikacji.</li>
+<li>Dokonanie zakupu oznacza pełną i bezwarunkową akceptację niniejszego regulaminu.</li>
+</ol>
 </div>
 
 <div class="footer">
-© BlockZone.PL
+© BlockZone.PL — Regulamin sklepu
 </div>
 
 </div>
+</main>
 
 </body>
 </html>
